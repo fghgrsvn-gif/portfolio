@@ -1,0 +1,14 @@
+[
+  {"id":"I01","task":"找到示例成分 A摘要及对应限制。","entries":["demo-ingredient-a"],"required":["demo-ingredient-a:summary","demo-ingredient-a:limit0"]},
+  {"id":"I02","task":"找到示例成分 B摘要及对应限制。","entries":["demo-ingredient-b"],"required":["demo-ingredient-b:summary","demo-ingredient-b:limit0"]},
+  {"id":"I03","task":"找到示例成分 C摘要及两条限制。","entries":["demo-ingredient-c"],"required":["demo-ingredient-c:summary","demo-ingredient-c:limit0","demo-ingredient-c:limit1"]},
+  {"id":"I04","task":"找到示例成分 D 摘要及两条限制。","entries":["demo-ingredient-d"],"required":["demo-ingredient-d:summary","demo-ingredient-d:limit0","demo-ingredient-d:limit1"]},
+  {"id":"M01","task":"分别找到示例成分 A与示例成分 B的摘要和限制。","entries":["demo-ingredient-a","demo-ingredient-b"],"required":["demo-ingredient-a:summary","demo-ingredient-a:limit0","demo-ingredient-b:summary","demo-ingredient-b:limit0"]},
+  {"id":"M02","task":"分别找到示例成分 C与示例成分 D 的摘要和限制。","entries":["demo-ingredient-c","demo-ingredient-d"],"required":["demo-ingredient-c:summary","demo-ingredient-c:limit0","demo-ingredient-d:summary","demo-ingredient-d:limit0"]},
+  {"id":"M03","task":"分别找到示例成分 A和示例成分 E的摘要和限制。","entries":["demo-ingredient-a","demo-ingredient-e"],"required":["demo-ingredient-a:summary","demo-ingredient-a:limit0","demo-ingredient-e:summary","demo-ingredient-e:limit0"]},
+  {"id":"M04","task":"在三个成分条目里找到每个成分的使用限制。","entries":["demo-ingredient-b","demo-ingredient-c","demo-ingredient-e"],"required":["demo-ingredient-b:limit0","demo-ingredient-c:limit0","demo-ingredient-e:limit0"]},
+  {"id":"F01","task":"找到商品的完整成分表及该商品的限制。","entries":["demo-product-a","demo-ingredient-a","demo-ingredient-c"],"required":["demo-product-a:inci","demo-product-a:limit0"]},
+  {"id":"F02","task":"找到商品配方说明及其对应限制。","entries":["demo-product-a","demo-ingredient-d","demo-ingredient-e"],"required":["demo-product-a:formula","demo-product-a:limit0"]},
+  {"id":"F03","task":"同时找到商品资料的限制和一条示例成分 A限制。","entries":["demo-product-a","demo-ingredient-a","demo-ingredient-b"],"required":["demo-product-a:limit0","demo-ingredient-a:limit0"]},
+  {"id":"F04","task":"从较多成分条目中找到完整商品成分表及该商品的两条限制。","entries":["demo-ingredient-a","demo-ingredient-b","demo-ingredient-c","demo-ingredient-d","demo-ingredient-e","demo-product-a"],"required":["demo-product-a:inci","demo-product-a:limit0","demo-product-a:limit1"]}
+]

@@ -1,0 +1,13 @@
+{
+  "name": "color-mirror-evaluation",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "eval": "node src/run-evaluation.mjs",
+    "eval:live": "node src/run-evaluation.mjs --live"
+  },
+  "dependencies": { "zod": "3.25.76" }
+}

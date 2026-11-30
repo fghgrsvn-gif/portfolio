@@ -1,0 +1,167 @@
+{
+  "entries": [
+    {
+      "id": "demo-ingredient-a",
+      "status": "published",
+      "sourceIds": [
+        "demo-source-1"
+      ],
+      "body": {
+        "kind": "ingredient",
+        "name": "示例成分 A",
+        "summary": "示例成分 A摘要片段，用于核对报告引用。",
+        "projectUse": "示例成分 A用途片段，仅供演示。",
+        "limits": [
+          "示例成分 A的限制片段 1。"
+        ],
+        "functions": [
+          "示例成分 A的功能片段 1。",
+          "示例成分 A的功能片段 2。"
+        ]
+      }
+    },
+    {
+      "id": "demo-ingredient-b",
+      "status": "published",
+      "sourceIds": [
+        "demo-source-2"
+      ],
+      "body": {
+        "kind": "ingredient",
+        "name": "示例成分 B",
+        "summary": "示例成分 B摘要片段，用于核对报告引用。",
+        "projectUse": "示例成分 B用途片段，仅供演示。",
+        "limits": [
+          "示例成分 B的限制片段 1。"
+        ],
+        "functions": [
+          "示例成分 B的功能片段 1。",
+          "示例成分 B的功能片段 2。"
+        ]
+      }
+    },
+    {
+      "id": "demo-ingredient-c",
+      "status": "published",
+      "sourceIds": [
+        "demo-source-4",
+        "demo-source-6"
+      ],
+      "body": {
+        "kind": "ingredient",
+        "name": "示例成分 C",
+        "summary": "示例成分 C摘要片段，用于核对报告引用。",
+        "projectUse": "示例成分 C用途片段，仅供演示。",
+        "limits": [
+          "示例成分 C的限制片段 1。",
+          "示例成分 C的限制片段 2。"
+        ],
+        "functions": [
+          "示例成分 C的功能片段 1。",
+          "示例成分 C的功能片段 2。"
+        ]
+      }
+    },
+    {
+      "id": "demo-ingredient-d",
+      "status": "published",
+      "sourceIds": [
+        "demo-source-3"
+      ],
+      "body": {
+        "kind": "ingredient",
+        "name": "示例成分 D",
+        "summary": "示例成分 D摘要片段，用于核对报告引用。",
+        "projectUse": "示例成分 D用途片段，仅供演示。",
+        "limits": [
+          "示例成分 D的限制片段 1。",
+          "示例成分 D的限制片段 2。"
+        ],
+        "functions": [
+          "示例成分 D的功能片段 1。"
+        ]
+      }
+    },
+    {
+      "id": "demo-ingredient-e",
+      "status": "published",
+      "sourceIds": [
+        "demo-source-5"
+      ],
+      "body": {
+        "kind": "ingredient",
+        "name": "示例成分 E",
+        "summary": "示例成分 E摘要片段，用于核对报告引用。",
+        "projectUse": "示例成分 E用途片段，仅供演示。",
+        "limits": [
+          "示例成分 E的限制片段 1。"
+        ],
+        "functions": [
+          "示例成分 E的功能片段 1。",
+          "示例成分 E的功能片段 2。"
+        ]
+      }
+    },
+    {
+      "id": "demo-product-a",
+      "status": "published",
+      "sourceIds": [
+        "demo-source-3"
+      ],
+      "body": {
+        "kind": "product",
+        "name": "示例商品 A",
+        "summary": "示例商品 A摘要片段，用于核对报告引用。",
+        "projectUse": "示例商品 A用途片段，仅供演示。",
+        "limits": [
+          "示例商品 A的限制片段 1。",
+          "示例商品 A的限制片段 2。"
+        ],
+        "formulaNote": "示例商品 A的示例配方说明，需与该商品限制一起展示。",
+        "rawInci": [
+          "DEMO-INGREDIENT-A",
+          "DEMO-INGREDIENT-B"
+        ],
+        "market": "合成示例"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "demo-source-1",
+      "title": "合成资料来源 1",
+      "url": "https://example.invalid/evidence/demo-source-1",
+      "publisher": "作品集演示"
+    },
+    {
+      "id": "demo-source-2",
+      "title": "合成资料来源 2",
+      "url": "https://example.invalid/evidence/demo-source-2",
+      "publisher": "作品集演示"
+    },
+    {
+      "id": "demo-source-3",
+      "title": "合成资料来源 3",
+      "url": "https://example.invalid/evidence/demo-source-3",
+      "publisher": "作品集演示"
+    },
+    {
+      "id": "demo-source-4",
+      "title": "合成资料来源 4",
+      "url": "https://example.invalid/evidence/demo-source-4",
+      "publisher": "作品集演示"
+    },
+    {
+      "id": "demo-source-5",
+      "title": "合成资料来源 5",
+      "url": "https://example.invalid/evidence/demo-source-5",
+      "publisher": "作品集演示"
+    },
+    {
+      "id": "demo-source-6",
+      "title": "合成资料来源 6",
+      "url": "https://example.invalid/evidence/demo-source-6",
+      "publisher": "作品集演示"
+    }
+  ]
+}

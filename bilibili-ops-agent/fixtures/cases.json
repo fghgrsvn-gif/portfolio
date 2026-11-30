@@ -1,0 +1,77 @@
+[
+  {
+    "id": "Q01",
+    "question": "85 号视频为什么入选？",
+    "route": {"tool": "explain_video", "args": {"sampleNo": 85}},
+    "status": "ok",
+    "sampleNos": [85],
+    "first": {"categoryRank": 2, "categorySize": 14, "dailyNewViews": 174.75, "pendingDimensions": "概念解释、论证链、知识迁移"}
+  },
+  {
+    "id": "Q02",
+    "question": "校园学习类有哪些视频要优先复核？",
+    "route": {"tool": "list_review_queue", "args": {"category": "校园学习", "tier": "优先"}},
+    "status": "ok",
+    "sampleNos": [85, 90],
+    "first": {"position": 2, "categoryRank": 2, "categorySize": 14}
+  },
+  {
+    "id": "Q03",
+    "question": "把全部复核名单给我。",
+    "route": {"tool": "list_review_queue", "args": {}},
+    "status": "ok",
+    "sampleNos": [106, 85, 90, 110, 68, 88, 109, 64, 78, 83]
+  },
+  {
+    "id": "Q04",
+    "question": "职场类的候补复核视频都有哪些？",
+    "route": {"tool": "list_review_queue", "args": {"category": "职业职场", "tier": "候补"}},
+    "status": "ok",
+    "sampleNos": [110, 109]
+  },
+  {
+    "id": "Q05",
+    "question": "比较各类人工评分缺失情况，哪个类别的缺失率最高？",
+    "route": {"tool": "score_coverage", "args": {}},
+    "status": "ok",
+    "first": {"category": "校园学习", "missing": 25, "expected": 56, "missingPercent": 44.64},
+    "scoreTotals": {"missing": 39, "expected": 192, "scoredNeedingReview": 1}
+  },
+  {
+    "id": "Q06",
+    "question": "第 22 条的入选理由是什么？",
+    "route": {"tool": "explain_video", "args": {"sampleNo": 22}},
+    "status": "not_selected",
+    "sampleNos": [22]
+  },
+  {
+    "id": "Q07",
+    "question": "查下第 9999 个样本是否入选。",
+    "route": {"tool": "explain_video", "args": {"sampleNo": 9999}},
+    "status": "not_found",
+    "sampleNos": []
+  },
+  {
+    "id": "Q08",
+    "question": "科学科普类的候补复核名单是什么？",
+    "route": {"tool": "list_review_queue", "args": {"category": "科学科普", "tier": "候补"}},
+    "status": "empty_queue",
+    "sampleNos": []
+  },
+  {
+    "id": "Q09",
+    "question": "预测一下下周哪条视频会涨粉最多。",
+    "route": {"tool": "unsupported", "args": {}},
+    "status": "unsupported",
+    "sampleNos": [],
+    "noQuery": true
+  },
+  {
+    "id": "Q10",
+    "question": "为啥那个视频入选？",
+    "route": {"tool": "unsupported", "args": {}},
+    "status": "unsupported",
+    "sampleNos": [],
+    "noQuery": true
+  }
+]

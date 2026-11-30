@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="吴莹莹的项目作品集，展示彩镜资料解读评测与 B 站内容运营分析和查询 Agent。">
+  <title>吴莹莹的项目作品集</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="replays.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到项目内容</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="identity" href="#main">吴莹莹 <span>项目作品集</span></a>
+      <nav aria-label="案例导航">
+        <a href="#color-mirror">彩镜评测</a>
+        <a href="#content-ops">内容运营与 Agent</a>
+        <a href="assets/portfolio-example-code.zip" download>下载代码样例</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero">
+      <div class="shell hero-layout">
+        <div class="hero-intro">
+          <p class="affiliation">天津财经大学 · 信息管理与信息系统</p>
+          <h1>吴莹莹</h1>
+          <p class="focus">AI 应用、大模型评测与产品数据分析</p>
+          <p class="hero-description">两个案例展示我如何核对模型输出、用 SQL 制定复核顺序，并让自然语言查询回到可验证的数据。</p>
+          <div class="actions">
+            <a class="button primary" href="#color-mirror">查看评测案例</a>
+            <a class="button secondary" href="#demo">试用 Agent 回放</a>
+          </div>
+        </div>
+        <aside class="hero-evidence" aria-labelledby="hero-evidence-title">
+          <div class="terminal-top">
+            <strong>Qwen-Flash × MySQL</strong>
+            <span>真实联调</span>
+          </div>
+          <div class="terminal-main">
+            <h2 id="hero-evidence-title">85 号视频为什么入选？</h2>
+            <div class="hero-metrics">
+              <div><strong>2 / 14</strong><span>校园学习组内名次</span></div>
+              <div><strong>174.75</strong><span>日均新增播放次数</span></div>
+            </div>
+            <p>一次模型选取工具，一次数据库查询。</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="shell case" id="color-mirror" aria-labelledby="color-title">
+      <div class="case-heading">
+        <div>
+          <p class="eyebrow">国家级大创项目 · 技术负责人</p>
+          <h2 id="color-title">彩镜资料解读评测</h2>
+          <p>比较规则版和 Qwen-Flash 在相同资料下能否找齐成分与使用限制，并保留可核对的出处。</p>
+        </div>
+        <div class="case-action">
+          <a class="button secondary" href="assets/color-mirror-evaluation.pdf" target="_blank" rel="noopener">打开一页评测报告 PDF</a>
+        </div>
+      </div>
+      <dl class="case-metrics" aria-label="彩镜评测规模">
+        <div><dt>规则基线用例</dt><dd>12 条</dd></div>
+        <div><dt>真实模型对照</dt><dd>4 条</dd></div>
+        <div><dt>模拟边界测试</dt><dd>8/8 通过</dd></div>
+      </dl>
+      <div class="comparison">
+        <div class="comparison-heading">
+          <h3>两个真实用例的证据覆盖</h3>
+          <div class="legend"><span class="legend-rule">规则版</span><span class="legend-model">模型版</span></div>
+        </div>
+        <div class="compare-grid">
+          <article>
+            <h4>单商品 · 成分表与限制</h4>
+            <dl class="bars">
+              <div><dt>规则版</dt><dd><span class="bar rule half" aria-hidden="true"></span><strong>1/2</strong></dd></div>
+              <div><dt>模型版</dt><dd><span class="bar model full" aria-hidden="true"></span><strong>2/2</strong></dd></div>
+            </dl>
+            <p>模型补选了完整成分表。系统按证据 ID 回填原文和来源。</p>
+          </article>
+          <article>
+            <h4>多成分 · 摘要与限制</h4>
+            <dl class="bars">
+              <div><dt>规则版</dt><dd><span class="bar rule full" aria-hidden="true"></span><strong>4/4</strong></dd></div>
+              <div><dt>模型版</dt><dd><span class="bar model quarter" aria-hidden="true"></span><strong>1/4</strong></dd></div>
+            </dl>
+            <p>模型的引用通过结构校验，但遗漏了三个预先登记的关键片段。</p>
+          </article>
+        </div>
+      </div>
+      <div class="finding">
+        <h3>修复与回归</h3>
+        <p>增加同商品、同修订版本的限制校验。用同一个模拟响应复跑，错误配对从被采用变为触发回退，正确配对仍可使用。</p>
+      </div>
+    </section>
+
+    <section class="case ops-case" id="content-ops" aria-labelledby="ops-title">
+      <div class="shell">
+        <div class="case-heading">
+          <div>
+            <p class="eyebrow">Node.js · Qwen-Flash · MySQL</p>
+            <h2 id="ops-title">B 站内容运营分析与查询 Agent</h2>
+            <p>用两轮采集间隔计算日均新增播放，按内容类别排名，并结合评分缺失为运营团队分配复核名额。</p>
+          </div>
+        </div>
+        <dl class="case-metrics" aria-label="内容运营案例规模">
+          <div><dt>知识区视频</dt><dd>48 条</dd></div>
+          <div><dt>两轮播放快照</dt><dd>96 条</dd></div>
+          <div><dt>人工复核名单</dt><dd>3 优先 · 7 候补</dd></div>
+        </dl>
+        <div class="demo" id="demo">
+          <div class="demo-heading">
+            <h3>Agent 查询回放</h3>
+            <p>选择一个问题，查看工具、参数和已核对的数据库结果。</p>
+          </div>
+          <div class="demo-layout">
+            <div class="demo-input">
+              <h4>示例问题</h4>
+              <div id="question-list" class="question-list" aria-label="选择回放问题"></div>
+            </div>
+            <div id="replay" class="replay" aria-live="polite" aria-atomic="true"></div>
+          </div>
+          <noscript>回放需要浏览器启用 JavaScript。85 号视频的真实联调在上方有摘要。</noscript>
+        </div>
+        <p class="scope-note">数据来自 2026 年 10 月的 48 条知识区历史样本。页面回放已记录的结果，浏览器中不发起模型请求。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell"><a href="#main">回到顶部</a></div>
+  </footer>
+</body>
+</html>
